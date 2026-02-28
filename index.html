@@ -1,0 +1,373 @@
+Index · HTML
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portolio - MRH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="js.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a href="#hero" class="nav-logo">MRH<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Om mig</a></li>
+        <li><a href="#projects">Projekter</a></li>
+        <li><a href="#skills">Kompetencer</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+    </nav>
+    <section id="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">✦ Frontend Udvikler under uddannelse</p>
+        <h1>
+          Jeg bygger
+          <span class="line2">fremtidens web.</span>
+        </h1>
+        <p class="hero-sub">
+          Jeg er <strong>Mathias Rønne-Hansen</strong> — en frontend-udvikler
+          under uddannelse med en passion for at skabe elegante, hurtige og
+          indbydende digitale oplevelser.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Se mine projekter →</a>
+          <a href="#contact" class="btn btn-outline">Tag kontakt</a>
+        </div>
+      </div>
+      <div class="hero-code">
+        <div class="dot-row">
+          <div class="dot" style="background: #ff5f56"></div>
+          <div class="dot" style="background: #ffbd2e"></div>
+          <div class="dot" style="background: #27c93f"></div>
+        </div>
+        <div>
+          <!-- <span class="comment">// portfolio.ts</span> -->
+        </div>
+        <div>&nbsp;</div>
+        <div><span class="kw">const</span> udvikler = {</div>
+        <div>
+          &nbsp; <span class="prop">navn</span>:
+          <span class="str">'Mathias R-H'</span>,
+        </div>
+        <div>
+          &nbsp; <span class="prop">rolle</span>:
+          <span class="str">'Frontend Dev'</span>,
+        </div>
+        <div>
+          &nbsp; <span class="prop">studerer</span>:
+          <span class="num">true</span>,
+        </div>
+        <div>
+          &nbsp; <span class="prop">evner</span>: [<span class="str"
+            >'HTML'</span
+          >, <span class="str">'CSS'</span>, <span class="str">'JS'</span>],
+        </div>
+        <div>
+          &nbsp; <span class="prop">lederEfterPraktikplads</span>:
+          <span class="num">true</span>
+        </div>
+        <div>};</div>
+        <div>&nbsp;</div>
+        <div><span class="fn">udvikler</span>.showCase();</div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="section-tag">Opdagelse</div>
+      <h2>Om mig</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hej! Jeg er <strong>Mathias Rønne-Hansen</strong>, en
+            frontend-udvikler under uddannelse fra Danmark. Jeg brænder for at
+            omsætte idéer til rene, interaktive weboplevelser, som folk elsker
+            at bruge.
+          </p>
+          <p>
+            Jeg er i gang med min uddannelse og bygger et solidt fundament inden
+            for <strong>HTML, CSS, JavaScript</strong> og moderne frameworks som
+            <strong>React</strong> og <strong>Astro</strong>. Hvert projekt er
+            en ny mulighed for at lære og vokse.
+          </p>
+          <p>
+            Når jeg ikke koder, udforsker jeg designtrends, eksperimenterer med
+            animationer og fokuserer på de fine detaljer, der løfter en god
+            brugergrænseflade.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-num">DK</div>
+              <div class="stat-label">Baseret i Danmark</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2025</div>
+              <div class="stat-label">Startede uddannelse</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-wrap">
+          <div class="about-img-inner">
+            <img src="mig.webp" alt="" class="about-img-placeholder" />
+            <div class="about-corner tl"></div>
+            <div class="about-corner br"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="section-tag">Fremvisning</div>
+      <h2>Udvalgte projekter</h2>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <img src="rh.webp" alt="" class="project-img" />
+          <div class="project-body">
+            <div class="project-title">Catering-hjemmeside</div>
+            <div class="project-desc">
+              En simpel og responsiv hjemmeside lavet for et familiemedlem, der
+              for nyligt har startet deres egen cateringvirksomhed
+            </div>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://rhcatering.dk/" class="project-link"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                Live Demo</a
+              >
+              <a
+                href="https://github.com/Mathiasrhansen/rhcatering"
+                class="project-link"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  />
+                </svg>
+                GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" style="transition-delay: 0.1s">
+          <img src="todo.webp" alt="" class="project-img" />
+          <div class="project-body">
+            <div class="project-title">To-do liste</div>
+            <div class="project-desc">
+              En responsiv to-do liste med dynamisk filtrering
+            </div>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://mathias-todo.netlify.app/" class="project-link"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                Live Demo</a
+              >
+              <a
+                href="https://github.com/Mathiasrhansen/to-do"
+                class="project-link"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  />
+                </svg>
+                GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="section-tag">Værktøjskasse</div>
+      <h2>Teknologier</h2>
+      <div class="skills-grid">
+        <div class="skill-item reveal">
+          <img src="html.svg" alt="" class="skill-icon" />
+          <div class="skill-name">HTML5</div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay: 0.05s">
+          <img src="css.svg" alt="" class="skill-icon" />
+          <div class="skill-name">CSS3</div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay: 0.1s">
+          <img src="js.svg" alt="" class="skill-icon" />
+          <div class="skill-name">JavaScript</div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay: 0.15s">
+          <img src="astro.svg" alt="" class="skill-icon" />
+          <div class="skill-name">Astro</div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay: 0.2s">
+          <img src="figma.svg" alt="" class="skill-icon" />
+          <div class="skill-name">Figma</div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay: 0.25s">
+          <img src="vs.svg" alt="" class="skill-icon" />
+          <div class="skill-name">VS Code</div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="section-ta">Kommunikation</div>
+      <div class="contact-container">
+        <div>
+          <h2>Lad os snakke</h2>
+          <div class="contact-wrap">
+            <div class="contact-info reveal">
+              <p>
+                Jeg er altid åben for nye muligheder, samarbejder og samtaler.
+                Uanset om du har et projekt i tankerne eller bare vil sige hej —
+                min indbakke er åben.
+              </p>
+              <div class="contact-details">
+                <a
+                  href="https://github.com/Mathiasrhansen"
+                  target="_blank"
+                  class="contact-item"
+                >
+                  <img src="github.svg" alt="" class="contact-icon" />
+                  GitHub-profil
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/mathias-r%C3%B8nne-hansen-3b30363b4/"
+                  target="_blank"
+                  class="contact-item"
+                >
+                  <img src="linkedin.svg" alt="" class="contact-icon" />
+                  LinkedIn-profil
+                </a>
+                <p class="contact-item">
+                  <img
+                    src="outlook.svg"
+                    alt=""
+                    class="contact-icon"
+                  />math86s0@stud.ek.dk
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="status-card reveal">
+          <div class="card-header">
+            <span class="card-label">// status</span>
+            <div class="status-badge">
+              <div class="pulse-dot"></div>
+              Tilgængelig
+            </div>
+          </div>
+          <div class="avail-row">
+            <div class="avail-item">
+              <span class="avail-key">type</span>
+              <span class="avail-val highlight">Praktikplads</span>
+            </div>
+            <div class="avail-item">
+              <span class="avail-key">sted</span>
+              <span class="avail-val">Danmark · Remote OK</span>
+            </div>
+            <div class="avail-item">
+              <span class="avail-key">start</span>
+              <span class="avail-val">Starten af August</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="open-to-label">Åben for</div>
+          <div class="tags">
+            <span class="tag">Praktik</span>
+            <span class="tag">Freelance</span>
+            <span class="tag">Frontend</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-left">© 2026 <span>Mathias Rønne-Hansen</span></div>
+      <div class="footer-socials">
+        <a
+          href="https://github.com/Mathiasrhansen"
+          target="_blank"
+          class="social-btn"
+          title="GitHub"
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/mathias-r%C3%B8nne-hansen-3b30363b4/"
+          target="_blank"
+          class="social-btn"
+          title="LinkedIn"
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <path
+              d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+            />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
